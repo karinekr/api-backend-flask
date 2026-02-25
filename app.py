@@ -4,10 +4,6 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)
 
-usuarios = []from flask import Flask, request, jsonify
-
-app = Flask(__name__)
-
 usuarios = []
 
 @app.route("/")
